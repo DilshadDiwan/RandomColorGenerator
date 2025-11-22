@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+#box{
+    height: 500px;
+    width: 500px;
+    background-color: red;
+    border-radius: 15px;
+}
+#btn{
+    background-color: blueviolet;
+    padding: 20px 70px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+#btn:active{
+    scale: 0.95;
+}
